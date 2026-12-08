@@ -39,14 +39,16 @@ const SocialIcons = () => {
     <div className="icons-section">
       <div className="social-icons" data-cursor="icons" id="social">
         <span onMouseMove={handlePointerMove} onMouseLeave={handlePointerLeave}>
-          <a href="https://github.com/sommayadeep" target="_blank">
+          <a href="https://github.com/sommayadeep" target="_blank" rel="noopener noreferrer" aria-label="Sommayadeep Saha on GitHub">
             <FaGithub />
           </a>
         </span>
         <span onMouseMove={handlePointerMove} onMouseLeave={handlePointerLeave}>
           <a
-            href="https://www.linkedin.com/in/sommayadeep-saha-127baa335/"
+            href="https://linkedin.com/in/sommayadeep-saha/"
             target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Sommayadeep Saha on LinkedIn"
           >
             <FaLinkedinIn />
           </a>

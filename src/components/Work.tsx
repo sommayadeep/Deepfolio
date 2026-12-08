@@ -182,9 +182,9 @@ const Work = () => {
   }, [currentIndex, goToSlide, projectCount]);
 
   return (
-    <div className="work-section" id="work">
+    <section className="work-section" id="work" aria-labelledby="work-title">
       <div className="work-container section-container">
-        <h2>
+        <h2 id="work-title">
           My <span>Work</span>
         </h2>
 
@@ -233,11 +233,11 @@ const Work = () => {
                 <div className="carousel-slide" key={index}>
                   <div className="carousel-content">
                     <div className="carousel-info">
-                      <div className="carousel-number">
-                        <h3>0{index + 1}</h3>
+                      <div className="carousel-number" aria-hidden="true">
+                        <span>0{index + 1}</span>
                       </div>
                       <div className="carousel-details">
-                        <h4>{project.title}</h4>
+                        <h3>{project.title}</h3>
                         <p className="carousel-category">
                           {project.category}
                         </p>
@@ -253,10 +253,10 @@ const Work = () => {
                     <div className="carousel-image-wrapper">
                       <WorkImage
                         image={project.image}
-                        alt={project.title}
+                        alt={`Screenshot of ${project.title}`}
                         link={project.link}
                       />
-                    </div>
+                    </section>
                   </div>
                 </div>
               ))}

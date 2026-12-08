@@ -7,7 +7,7 @@
   background-color: var(--backgroundColor);
 }
 
-.contact-section h3 {
+.contact-section > .contact-container > h2 {
   font-size: 60px;
   font-weight: 400;
   text-transform: uppercase;
@@ -40,13 +40,13 @@ a.contact-social {
   border-bottom: 1px solid #ccc;
 }
 
-.contact-box h2 {
+.contact-box .contact-credit {
   font-weight: 400;
   font-size: 23px;
   margin: 0;
 }
 
-.contact-box h2>span {
+.contact-box .contact-credit > span {
   color: var(--accentColor);
 }
 
@@ -60,11 +60,11 @@ a.contact-social {
 }
 
 @media only screen and (max-width: 1600px) {
-  .contact-section h3 {
+  .contact-section > .contact-container > h2 {
     font-size: 50px;
   }
 
-  .contact-box h2 {
+  .contact-box .contact-credit {
     font-size: 20px;
   }
 
@@ -74,11 +74,11 @@ a.contact-social {
 }
 
 @media only screen and (max-width: 1300px) {
-  .contact-section h3 {
+  .contact-section > .contact-container > h2 {
     font-size: 40px;
   }
 
-  .contact-box h2 {
+  .contact-box .contact-credit {
     font-size: 18px;
   }
 

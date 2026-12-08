@@ -67,7 +67,7 @@
   align-items: flex-start;
 }
 
-.carousel-number h3 {
+.carousel-number span {
   font-size: 60px;
   line-height: 1;
   margin: 0;
@@ -81,7 +81,7 @@
   gap: 8px;
 }
 
-.carousel-details h4 {
+.carousel-details h3 {
   font-size: 28px;
   font-weight: 500;
   margin: 0;
@@ -309,11 +309,11 @@
     font-size: 50px;
   }
 
-  .carousel-details h4 {
+  .carousel-details h3 {
     font-size: 22px;
   }
 
-  .carousel-number h3 {
+  .carousel-number span {
     font-size: 45px;
   }
 
@@ -373,7 +373,7 @@
     font-size: 35px;
   }
 
-  .carousel-details h4 {
+  .carousel-details h3 {
     font-size: 20px;
   }
 

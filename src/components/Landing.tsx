@@ -4,19 +4,13 @@ import "./styles/Landing.css";
 const Landing = ({ children }: PropsWithChildren) => {
   return (
     <>
-      <div className="landing-section" id="landingDiv">
+      <section className="landing-section" id="landingDiv" aria-labelledby="landing-title">
         <div className="landing-container">
           <div className="landing-intro">
-            <h2>Hello! I'm</h2>
-            <h1 aria-label="Sommayadeep Saha">
-              Sommayadeep
-              <br />
-              <span>Saha</span>
-            </h1>
+            <h1 id="landing-title">Hi, I&apos;m Sommayadeep Saha</h1>
           </div>
           <div className="landing-info">
-            <h3>Sommayadeep Saha</h3>
-            <h3>AI &amp; Web3 Enthusiast</h3>
+            <p className="landing-role">AI/ML Engineer &amp; Full Stack Developer</p>
             <h2 className="landing-info-h2">
               <div className="landing-h2-1">Computer Science</div>
               <div className="landing-h2-2">Student</div>
@@ -28,7 +22,7 @@ const Landing = ({ children }: PropsWithChildren) => {
           </div>
         </div>
         {children}
-      </div>
+      </section>
     </>
   );
 };

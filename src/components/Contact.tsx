@@ -8,9 +8,9 @@ const PHONE_LINK = "tel:+916909790275";
 
 const Contact = () => {
   return (
-    <div className="contact-section section-container" id="contact">
+    <section className="contact-section section-container" id="contact" aria-labelledby="contact-title">
       <div className="contact-container">
-        <h3>Contact</h3>
+        <h2 id="contact-title">Contact</h2>
         <div className="contact-flex">
           <div className="contact-box">
             <h4>Email</h4>
@@ -38,14 +38,16 @@ const Contact = () => {
             <a
               href="https://github.com/sommayadeep"
               target="_blank"
+              rel="noopener noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
               Github <MdArrowOutward />
             </a>
             <a
-              href="https://www.linkedin.com/in/sommayadeep-saha-127baa335/"
+              href="https://linkedin.com/in/sommayadeep-saha/"
               target="_blank"
+              rel="noopener noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
@@ -70,13 +72,13 @@ const Contact = () => {
             </a>
           </div>
           <div className="contact-box">
-            <h2>
+            <p className="contact-credit">
               Designed and Developed <br /> by <span>Sommayadeep Saha</span>
-            </h2>
+            </p>
             <h5>
               <MdCopyright /> 2026
             </h5>
-          </div>
+          </section>
         </div>
       </div>
     </div>

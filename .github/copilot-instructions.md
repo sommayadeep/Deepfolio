@@ -1,0 +1,1 @@
+/Volumes/T7 Shield/AI-Development/agents/copilot/copilot-instructions.md
