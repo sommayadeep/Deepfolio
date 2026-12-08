@@ -49,7 +49,7 @@ const Contact = () => {
               Github <MdArrowOutward />
             </a>
             <a
-              href="https://linkedin.com/in/sommayadeep-saha/"
+              href="https://www.linkedin.com/in/sommayadeep-saha"
               target="_blank"
               rel="noopener noreferrer"
               data-cursor="disable"
