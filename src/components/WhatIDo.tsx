@@ -33,7 +33,7 @@ const WhatIDo = () => {
             I<span className="do-h2"> DO</span>
           </div>
         </h2>
-      </section>
+      </div>
       <div className="what-box">
         <div className="what-box-in">
           <div className="what-border2">
@@ -146,7 +146,7 @@ const WhatIDo = () => {
               <div className="what-arrow"></div>
             </div>
           </div>
-        </div>
+        </section>
       </div>
     </div>
   );

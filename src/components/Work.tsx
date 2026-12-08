@@ -257,7 +257,7 @@ const Work = () => {
                         link={project.link}
                       />
                     </div>
-                  </section>
+                  </div>
                 </div>
               ))}
             </div>
@@ -300,7 +300,7 @@ const Work = () => {
           )}
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 
