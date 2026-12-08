@@ -1,4 +1,11 @@
-import { lazy, PropsWithChildren, Suspense, useEffect, useState } from "react";
+import {
+  lazy,
+  PropsWithChildren,
+  Suspense,
+  useEffect,
+  useRef,
+  useState,
+} from "react";
 import About from "./About";
 import Career from "./Career";
 import Contact from "./Contact";
@@ -11,6 +18,11 @@ import Work from "./Work";
 import setSplitText from "./utils/splitText";
 
 const TechStack = lazy(() => import("./TechStack"));
+const techStackFallback = (
+  <div className="techstack" aria-labelledby="techstack-title">
+    <h2 id="techstack-title">My Tech Stack</h2>
+  </div>
+);
 
 const MainContainer = ({ children }: PropsWithChildren) => {
   const [isDesktopView, setIsDesktopView] = useState<boolean>(
@@ -19,6 +31,8 @@ const MainContainer = ({ children }: PropsWithChildren) => {
   const [showCursor, setShowCursor] = useState<boolean>(
     window.matchMedia("(hover: hover) and (pointer: fine)").matches
   );
+  const [shouldLoadTechStack, setShouldLoadTechStack] = useState(false);
+  const techStackTriggerRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     let resizeTimeout: ReturnType<typeof window.setTimeout> | null = null;
@@ -52,6 +66,24 @@ const MainContainer = ({ children }: PropsWithChildren) => {
     };
   }, []);
 
+  useEffect(() => {
+    const trigger = techStackTriggerRef.current;
+    if (!isDesktopView || shouldLoadTechStack || !trigger) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setShouldLoadTechStack(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "400px 0px" }
+    );
+
+    observer.observe(trigger);
+    return () => observer.disconnect();
+  }, [isDesktopView, shouldLoadTechStack]);
+
   return (
     <div className="container-main">
       {showCursor && <Cursor />}
@@ -67,9 +99,15 @@ const MainContainer = ({ children }: PropsWithChildren) => {
             <Career />
             <Work />
             {isDesktopView && (
-              <Suspense fallback={<div>Loading....</div>}>
-                <TechStack />
-              </Suspense>
+              <div ref={techStackTriggerRef}>
+                {shouldLoadTechStack ? (
+                  <Suspense fallback={techStackFallback}>
+                    <TechStack />
+                  </Suspense>
+                ) : (
+                  techStackFallback
+                )}
+              </div>
             )}
             <Contact />
           </div>
