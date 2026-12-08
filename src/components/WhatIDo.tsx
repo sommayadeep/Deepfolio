@@ -146,9 +146,9 @@ const WhatIDo = () => {
               <div className="what-arrow"></div>
             </div>
           </div>
-        </section>
+        </div>
       </div>
-    </div>
+    </section>
   );
 };
 
