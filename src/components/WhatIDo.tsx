@@ -31,9 +31,9 @@ const WhatIDo = () => {
           W<span className="hat-h2">HAT</span>
           <div>
             I<span className="do-h2"> DO</span>
-          </section>
+          </div>
         </h2>
-      </div>
+      </section>
       <div className="what-box">
         <div className="what-box-in">
           <div className="what-border2">

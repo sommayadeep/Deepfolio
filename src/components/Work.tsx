@@ -256,8 +256,8 @@ const Work = () => {
                         alt={`Screenshot of ${project.title}`}
                         link={project.link}
                       />
-                    </section>
-                  </div>
+                    </div>
+                  </section>
                 </div>
               ))}
             </div>

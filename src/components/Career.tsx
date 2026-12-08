@@ -61,7 +61,7 @@ const Career = () => {
                 <p className="career-subtitle">Arthashastra-AI • CodeInsight-AI • Turbofan RUL</p>
               </div>
               <p className="career-date">2026</p>
-            </section>
+            </div>
             <p>
               Built AI copilots and predictive models spanning underwriting,
               code review, and remaining useful life estimation. Combined Python,
@@ -71,7 +71,7 @@ const Career = () => {
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 
