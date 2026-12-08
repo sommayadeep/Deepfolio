@@ -8,12 +8,16 @@ const PHONE_LINK = "tel:+916909790275";
 
 const Contact = () => {
   return (
-    <section className="contact-section section-container" id="contact" aria-labelledby="contact-title">
+    <section
+      className="contact-section section-container"
+      id="contact"
+      aria-labelledby="contact-title"
+    >
       <div className="contact-container">
         <h2 id="contact-title">Contact</h2>
         <div className="contact-flex">
           <div className="contact-box">
-            <h4>Email</h4>
+            <h3>Email</h3>
             <p>
               <a
                 href={GMAIL_COMPOSE}
@@ -24,17 +28,17 @@ const Contact = () => {
                 {EMAIL}
               </a>
             </p>
-            <h4>Phone</h4>
+            <h3>Phone</h3>
             <p>
               <a href={PHONE_LINK} data-cursor="disable">
                 {PHONE_DISPLAY}
               </a>
             </p>
-            <h4>Education</h4>
+            <h3>Education</h3>
             <p>B.Tech CSE (AI/ML), SRM University AP</p>
           </div>
           <div className="contact-box">
-            <h4>Social</h4>
+            <h3>Social</h3>
             <a
               href="https://github.com/sommayadeep"
               target="_blank"
@@ -75,13 +79,13 @@ const Contact = () => {
             <p className="contact-credit">
               Designed and Developed <br /> by <span>Sommayadeep Saha</span>
             </p>
-            <h5>
+            <p className="contact-copyright">
               <MdCopyright /> 2026
-            </h5>
-          </section>
+            </p>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

@@ -2,9 +2,9 @@ import "./styles/Career.css";
 
 const Career = () => {
   return (
-    <div className="career-section section-container">
+    <section className="career-section section-container" aria-labelledby="career-title">
       <div className="career-container">
-        <h2>
+        <h2 id="career-title">
           My career <span>&</span>
           <br /> experience
         </h2>
@@ -15,10 +15,10 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>B.Tech CSE (AI/ML)</h4>
-                <h5>SRM University AP</h5>
+                <h3>B.Tech CSE (AI/ML)</h3>
+                <p className="career-subtitle">SRM University AP</p>
               </div>
-              <h3>2024 — Present</h3>
+              <p className="career-date">2024 — Present</p>
             </div>
             <p>
               Specializing in AI/ML with a CGPA of 8.7. Focused on DSA, OOP, DBMS,
@@ -29,10 +29,10 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Developer</h4>
-                <h5>Trilingo • AlgoViz • Student Management System</h5>
+                <h3>Developer</h3>
+                <p className="career-subtitle">Trilingo • AlgoViz • Student Management System</p>
               </div>
-              <h3>2024</h3>
+              <p className="career-date">2024</p>
             </div>
             <p>
               Shipped a voice-enabled translator (Trilingo), an interactive DSA
@@ -43,10 +43,10 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Full-Stack Engineer</h4>
-                <h5>SugarShield • MahendraChandra & Sons</h5>
+                <h3>Full-Stack Engineer</h3>
+                <p className="career-subtitle">SugarShield • MahendraChandra &amp; Sons</p>
               </div>
-              <h3>2025</h3>
+              <p className="career-date">2025</p>
             </div>
             <p>
               Delivered production web experiences focused on performance and
@@ -57,11 +57,11 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>AI Engineer</h4>
-                <h5>Arthashastra-AI • CodeInsight-AI • Turbofan RUL</h5>
+                <h3>AI Engineer</h3>
+                <p className="career-subtitle">Arthashastra-AI • CodeInsight-AI • Turbofan RUL</p>
               </div>
-              <h3>2026</h3>
-            </div>
+              <p className="career-date">2026</p>
+            </section>
             <p>
               Built AI copilots and predictive models spanning underwriting,
               code review, and remaining useful life estimation. Combined Python,

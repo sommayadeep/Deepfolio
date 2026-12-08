@@ -19,7 +19,7 @@
   justify-content: space-between;
 }
 
-.contact-flex h4 {
+.contact-flex h3 {
   font-weight: 500;
   margin: 0;
   opacity: 0.6;
@@ -50,7 +50,7 @@ a.contact-social {
   color: var(--accentColor);
 }
 
-.contact-box h5 {
+.contact-box .contact-copyright {
   font-size: 20px;
   font-weight: 500;
   line-height: 20px;
@@ -101,7 +101,7 @@ a.contact-social {
     margin-bottom: 0px;
   }
 
-  .contact-flex h4 {
+  .contact-flex h3 {
     margin-top: 20px;
   }
 

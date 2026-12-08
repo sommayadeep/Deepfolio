@@ -25,13 +25,13 @@ const WhatIDo = () => {
     };
   }, []);
   return (
-    <div className="whatIDO">
+    <section className="whatIDO" aria-labelledby="what-title">
       <div className="what-box">
-        <h2 className="title">
+        <h2 className="title" id="what-title">
           W<span className="hat-h2">HAT</span>
           <div>
             I<span className="do-h2"> DO</span>
-          </div>
+          </section>
         </h2>
       </div>
       <div className="what-box">

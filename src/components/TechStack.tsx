@@ -166,8 +166,8 @@ const TechStack = () => {
   }, []);
 
   return (
-    <div className="techstack" ref={techStackRef}>
-      <h2> My Techstack</h2>
+    <section className="techstack" ref={techStackRef} aria-labelledby="techstack-title">
+      <h2 id="techstack-title">My Tech Stack</h2>
 
       <Canvas
         dpr={[1, 1.5]}
@@ -215,7 +215,7 @@ const TechStack = () => {
           <N8AO color="#0f002c" aoRadius={2} intensity={1.15} />
         </EffectComposer>
       </Canvas>
-    </div>
+    </section>
   );
 };
 
