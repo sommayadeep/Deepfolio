@@ -48,10 +48,11 @@ function SphereGeo({
   const api = useRef<RapierRigidBody | null>(null);
 
   useFrame((_state, delta) => {
-    if (!isActive) return;
+    const body = api.current;
+    if (!isActive || !body) return;
     delta = Math.min(0.1, delta);
     const impulse = vec
-      .copy(api.current!.translation())
+      .copy(body.translation())
       .normalize()
       .multiply(
         new THREE.Vector3(
@@ -61,7 +62,7 @@ function SphereGeo({
         )
       );
 
-    api.current?.applyImpulse(impulse, true);
+    body.applyImpulse(impulse, true);
   });
 
   return (
