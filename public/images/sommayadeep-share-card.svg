@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B14"/>
+      <stop offset="1" stop-color="#101A2B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="0" x2="680" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#54F1E6"/>
+      <stop offset="1" stop-color="#45B8D1"/>
+    </linearGradient>
+    <filter id="glow" x="30" y="130" width="800" height="600" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="75"/>
+    </filter>
+    <clipPath id="portrait">
+      <rect x="752" y="83" width="390" height="390" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <ellipse cx="432" cy="454" rx="280" ry="115" fill="#24C8C0" fill-opacity=".12" filter="url(#glow)"/>
+  <rect x="64" y="70" width="5" height="490" rx="2.5" fill="url(#accent)"/>
+
+  <text x="100" y="156" fill="#54F1E6" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="4">PORTFOLIO</text>
+  <text x="100" y="250" fill="#F5F7FA" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="-1.5">Sommayadeep Saha</text>
+  <text x="100" y="316" fill="#54F1E6" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="600">AI/ML Engineer  |  Full-Stack Developer</text>
+  <text x="100" y="382" fill="#D5DCE7" font-family="Arial, Helvetica, sans-serif" font-size="21">B.Tech CSE (AI/ML) student</text>
+  <text x="100" y="416" fill="#D5DCE7" font-family="Arial, Helvetica, sans-serif" font-size="21">at SRM University AP.</text>
+  <text x="100" y="450" fill="#D5DCE7" font-family="Arial, Helvetica, sans-serif" font-size="21">Building intelligent software.</text>
+  <text x="100" y="512" fill="#AEBBCB" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500">sommayadeep.vercel.app</text>
+
+  <rect x="736" y="66" width="422" height="498" rx="28" fill="#FFFFFF"/>
+  <image href="sommayadeep-avatar.png" x="752" y="83" width="390" height="390" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
+  <text x="947" y="520" text-anchor="middle" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2">ENGINEERING  |  BUILDING  |  LEARNING</text>
+</svg>
