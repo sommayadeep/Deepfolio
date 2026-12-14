@@ -38,12 +38,26 @@
   width: 100%;
   border-top: 1px solid #363636;
   border-bottom: 1px solid #363636;
+  touch-action: pan-y;
+  cursor: grab;
+}
+
+.carousel-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .carousel-track {
   display: flex;
   transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
   will-change: transform;
+}
+
+.carousel-track-dragging {
+  cursor: grabbing;
+  transition: none;
+  user-select: none;
 }
 
 .carousel-slide {
@@ -383,6 +397,41 @@
 
   .carousel-slide {
     padding: 30px 0;
+  }
+
+  .carousel-navigation {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) 44px;
+    gap: 8px;
+    margin-top: 20px;
+  }
+
+  .carousel-navigation .carousel-arrow {
+    position: static;
+    width: 44px;
+    height: 44px;
+    transform: none;
+  }
+
+  .carousel-arrow-left,
+  .carousel-arrow-right {
+    left: auto;
+    right: auto;
+  }
+
+  .carousel-navigation .carousel-dots {
+    justify-content: flex-start;
+    gap: 8px;
+    max-width: 100%;
+    margin: 0;
+    overflow-x: auto;
+    padding: 6px;
+    box-sizing: border-box;
+    scrollbar-width: none;
+  }
+
+  .carousel-navigation .carousel-dots::-webkit-scrollbar {
+    display: none;
   }
 
   .timeline-item {

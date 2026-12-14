@@ -10,19 +10,9 @@ const WhatIDo = () => {
   useEffect(() => {
     if (ScrollTrigger.isTouch) {
       containerRef.current.forEach((container) => {
-        if (container) {
-          container.classList.remove("what-noTouch");
-          container.addEventListener("click", () => handleClick(container));
-        }
+        container?.classList.remove("what-noTouch");
       });
     }
-    return () => {
-      containerRef.current.forEach((container) => {
-        if (container) {
-          container.removeEventListener("click", () => handleClick(container));
-        }
-      });
-    };
   }, []);
   return (
     <section className="whatIDO" aria-labelledby="what-title">
@@ -61,6 +51,9 @@ const WhatIDo = () => {
           <div
             className="what-content what-noTouch"
             ref={(el) => setRef(el, 0)}
+            onClick={(event) => {
+              if (ScrollTrigger.isTouch) handleClick(event.currentTarget);
+            }}
           >
             <div className="what-border1">
               <svg height="100%">
@@ -110,6 +103,9 @@ const WhatIDo = () => {
           <div
             className="what-content what-noTouch"
             ref={(el) => setRef(el, 1)}
+            onClick={(event) => {
+              if (ScrollTrigger.isTouch) handleClick(event.currentTarget);
+            }}
           >
             <div className="what-border1">
               <svg height="100%">

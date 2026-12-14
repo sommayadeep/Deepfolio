@@ -23,6 +23,16 @@ const techStackFallback = (
     <h2 id="techstack-title">My Tech Stack</h2>
   </div>
 );
+const mobileTechStack = [
+  { name: "React", image: "/images/react2.webp" },
+  { name: "Next.js", image: "/images/next2.webp" },
+  { name: "Node.js", image: "/images/node2.webp" },
+  { name: "Express", image: "/images/express.webp" },
+  { name: "MongoDB", image: "/images/mongo.webp" },
+  { name: "MySQL", image: "/images/mysql.webp" },
+  { name: "TypeScript", image: "/images/typescript.webp" },
+  { name: "JavaScript", image: "/images/javascript.webp" },
+];
 
 const MainContainer = ({ children }: PropsWithChildren) => {
   const [isDesktopView, setIsDesktopView] = useState<boolean>(
@@ -98,7 +108,7 @@ const MainContainer = ({ children }: PropsWithChildren) => {
             <WhatIDo />
             <Career />
             <Work />
-            {isDesktopView && (
+            {isDesktopView ? (
               <div ref={techStackTriggerRef}>
                 {shouldLoadTechStack ? (
                   <Suspense fallback={techStackFallback}>
@@ -108,6 +118,23 @@ const MainContainer = ({ children }: PropsWithChildren) => {
                   techStackFallback
                 )}
               </div>
+            ) : (
+              <section
+                className="techstack techstack-mobile"
+                aria-labelledby="techstack-title"
+              >
+                <h2 className="title" id="techstack-title">
+                  My Tech Stack
+                </h2>
+                <ul className="techstack-mobile-grid">
+                  {mobileTechStack.map(({ name, image }) => (
+                    <li className="techstack-mobile-item" key={name}>
+                      <img src={image} alt="" loading="lazy" />
+                      <span>{name}</span>
+                    </li>
+                  ))}
+                </ul>
+              </section>
             )}
             <Contact />
           </div>

@@ -20,11 +20,49 @@ const refreshSplitText = () => {
   });
 };
 
+const registerRefreshListener = () => {
+  if (!refreshListenerRegistered) {
+    ScrollTrigger.addEventListener("refresh", refreshSplitText);
+    refreshListenerRegistered = true;
+  }
+};
+
 export default function setSplitText() {
   ScrollTrigger.config({ ignoreMobileResize: true });
-  if (window.innerWidth < 900) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
   const paras: NodeListOf<ParaElement> = document.querySelectorAll(".para");
   const titles: NodeListOf<ParaElement> = document.querySelectorAll(".title");
+
+  if (window.innerWidth < 900) {
+    [...paras, ...titles].forEach((element) => {
+      if (element.anim) {
+        element.anim.progress(1).kill();
+        element.split?.revert();
+      }
+
+      element.split = undefined;
+      element.anim = gsap.fromTo(
+        element,
+        { autoAlpha: 0, y: 18 },
+        {
+          autoAlpha: 1,
+          y: 0,
+          scrollTrigger: {
+            trigger:
+              element.closest("section") ?? element.parentElement?.parentElement,
+            toggleActions: "play pause resume reverse",
+            start: "top 88%",
+          },
+          duration: 0.7,
+          ease: "power2.out",
+        }
+      );
+    });
+
+    registerRefreshListener();
+    return;
+  }
 
   const TriggerStart = window.innerWidth <= 1024 ? "top 60%" : "20% 60%";
   const ToggleAction = "play pause resume reverse";
@@ -88,8 +126,5 @@ export default function setSplitText() {
     );
   });
 
-  if (!refreshListenerRegistered) {
-    ScrollTrigger.addEventListener("refresh", refreshSplitText);
-    refreshListenerRegistered = true;
-  }
+  registerRefreshListener();
 }

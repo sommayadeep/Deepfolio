@@ -1,4 +1,12 @@
-import { useState, useCallback, useEffect, useMemo } from "react";
+import {
+  useState,
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  type PointerEvent,
+  type WheelEvent,
+} from "react";
 import "./styles/Work.css";
 import WorkImage from "./WorkImage";
 import { MdArrowBack, MdArrowForward } from "react-icons/md";
@@ -89,6 +97,10 @@ const Work = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isAnimating, setIsAnimating] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
+  const dragStartX = useRef<number | null>(null);
+  const suppressClick = useRef(false);
+  const [dragOffset, setDragOffset] = useState(0);
+  const [isDragging, setIsDragging] = useState(false);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -181,6 +193,58 @@ const Work = () => {
     goToSlide(newIndex);
   }, [currentIndex, goToSlide, projectCount]);
 
+  const handlePointerDown = (event: PointerEvent<HTMLDivElement>) => {
+    if (projectCount <= 1 || event.button !== 0) return;
+
+    dragStartX.current = event.clientX;
+    setIsDragging(true);
+    event.currentTarget.setPointerCapture(event.pointerId);
+  };
+
+  const handlePointerMove = (event: PointerEvent<HTMLDivElement>) => {
+    if (dragStartX.current === null) return;
+    setDragOffset(event.clientX - dragStartX.current);
+  };
+
+  const finishPointerDrag = (event?: PointerEvent<HTMLDivElement>) => {
+    const startX = dragStartX.current;
+    const swipeDistance = startX === null || !event ? 0 : event.clientX - startX;
+
+    dragStartX.current = null;
+    setIsDragging(false);
+    setDragOffset(0);
+
+    if (Math.abs(swipeDistance) >= 48) {
+      suppressClick.current = true;
+      if (swipeDistance > 0) {
+        goToPrev();
+      } else {
+        goToNext();
+      }
+      window.setTimeout(() => {
+        suppressClick.current = false;
+      }, 0);
+    }
+  };
+
+  const handleWheel = (event: WheelEvent<HTMLDivElement>) => {
+    const delta =
+      Math.abs(event.deltaX) > Math.abs(event.deltaY)
+        ? event.deltaX
+        : event.shiftKey
+          ? event.deltaY
+          : 0;
+
+    if (!delta || projectCount <= 1) return;
+
+    event.preventDefault();
+    if (delta > 0) {
+      goToNext();
+    } else {
+      goToPrev();
+    }
+  };
+
   return (
     <section className="work-section" id="work" aria-labelledby="work-title">
       <div className="work-container section-container">
@@ -201,32 +265,26 @@ const Work = () => {
             </p>
           )}
 
-          {/* Navigation Arrows */}
-          <button
-            className="carousel-arrow carousel-arrow-left"
-            onClick={goToPrev}
-            aria-label="Previous project"
-            data-cursor="disable"
-            disabled={projectCount <= 1}
-          >
-            <MdArrowBack />
-          </button>
-          <button
-            className="carousel-arrow carousel-arrow-right"
-            onClick={goToNext}
-            aria-label="Next project"
-            data-cursor="disable"
-            disabled={projectCount <= 1}
-          >
-            <MdArrowForward />
-          </button>
-
           {/* Slides */}
-          <div className="carousel-track-container">
+          <div
+            className="carousel-track-container"
+            onPointerDown={handlePointerDown}
+            onPointerMove={handlePointerMove}
+            onPointerUp={finishPointerDrag}
+            onPointerCancel={() => finishPointerDrag()}
+            onWheel={handleWheel}
+            onClickCapture={(event) => {
+              if (suppressClick.current) {
+                event.preventDefault();
+                event.stopPropagation();
+                suppressClick.current = false;
+              }
+            }}
+          >
             <div
-              className="carousel-track"
+              className={`carousel-track ${isDragging ? "carousel-track-dragging" : ""}`}
               style={{
-                transform: `translateX(-${currentIndex * 100}%)`,
+                transform: `translateX(calc(-${currentIndex * 100}% + ${dragOffset}px))`,
               }}
             >
               {projects.map((project, index) => (
@@ -263,19 +321,38 @@ const Work = () => {
             </div>
           </div>
 
-          {/* Dot Indicators */}
-          <div className="carousel-dots">
-            {projects.map((_, index) => (
-              <button
-                key={index}
-                className={`carousel-dot ${index === currentIndex ? "carousel-dot-active" : ""
-                  }`}
-                onClick={() => goToSlide(index)}
-                aria-label={`Go to project ${index + 1}`}
-                data-cursor="disable"
-                disabled={projectCount <= 1}
-              />
-            ))}
+          <div className="carousel-navigation">
+            <button
+              className="carousel-arrow carousel-arrow-left"
+              onClick={goToPrev}
+              aria-label="Previous project"
+              data-cursor="disable"
+              disabled={projectCount <= 1}
+            >
+              <MdArrowBack />
+            </button>
+            <div className="carousel-dots">
+              {projects.map((_, index) => (
+                <button
+                  key={index}
+                  className={`carousel-dot ${index === currentIndex ? "carousel-dot-active" : ""
+                    }`}
+                  onClick={() => goToSlide(index)}
+                  aria-label={`Go to project ${index + 1}`}
+                  data-cursor="disable"
+                  disabled={projectCount <= 1}
+                />
+              ))}
+            </div>
+            <button
+              className="carousel-arrow carousel-arrow-right"
+              onClick={goToNext}
+              aria-label="Next project"
+              data-cursor="disable"
+              disabled={projectCount <= 1}
+            >
+              <MdArrowForward />
+            </button>
           </div>
 
           {timelineProjects.length > 0 && (

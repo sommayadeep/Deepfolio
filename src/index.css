@@ -135,3 +135,79 @@ body {
     font-size: 40px;
   }
 }
+
+.techstack-mobile {
+  display: none;
+}
+
+@media screen and (max-width: 1024px) {
+  .techstack-mobile {
+    display: block;
+    box-sizing: border-box;
+    width: var(--cWidth);
+    height: auto;
+    margin: 0 auto;
+    padding: 56px 0;
+    overflow: visible;
+  }
+
+  .techstack-mobile h2 {
+    position: static;
+    top: auto;
+    left: auto;
+    width: 100%;
+    margin: 0 0 24px;
+    font-size: clamp(2rem, 7vw, 2.5rem);
+    line-height: 1.1;
+    text-align: left;
+  }
+
+  .techstack-mobile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .techstack-mobile-item {
+    display: flex;
+    min-height: 104px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    box-sizing: border-box;
+    padding: 16px 10px;
+    border: 1px solid rgba(94, 234, 212, 0.2);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.035);
+    transition:
+      transform 0.25s ease,
+      border-color 0.25s ease,
+      background-color 0.25s ease;
+  }
+
+  .techstack-mobile-item img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+  }
+
+  .techstack-mobile-item span {
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+  }
+
+  .techstack-mobile-item:active {
+    transform: scale(0.97);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .techstack-mobile-item {
+    transition: none;
+  }
+}

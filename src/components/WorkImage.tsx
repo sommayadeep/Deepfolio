@@ -48,6 +48,7 @@ const WorkImage = (props: Props) => {
         <img
           src={imageSrc}
           alt={props.alt}
+          draggable={false}
           onError={() => {
             if (imageSrc !== FALLBACK_IMAGE) {
               setImageSrc(FALLBACK_IMAGE);
