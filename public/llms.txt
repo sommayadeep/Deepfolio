@@ -1,0 +1,24 @@
+# Sommayadeep Saha
+
+> Official portfolio of Sommayadeep Saha (username: sommayadeep), AI/ML Engineer and Full-Stack Developer pursuing a B.Tech in Computer Science and Engineering (AI & ML) at SRM University AP.
+
+## Official Identity
+- Full Name: Sommayadeep Saha
+- Username: sommayadeep
+- Website: https://sommayadeep.vercel.app/
+- GitHub: https://github.com/sommayadeep
+- LinkedIn: https://www.linkedin.com/in/sommayadeep-saha/
+- Education: B.Tech Computer Science and Engineering (AI & ML), SRM University AP
+
+## Overview
+Sommayadeep Saha builds intelligent applications and full-stack software solutions using Python, TypeScript, JavaScript, React, and Node.js.
+
+## Selected Projects
+- Deepfolio: https://sommayadeep.vercel.app/
+- Arthashastra-AI: https://github.com/sommayadeep/Arthashastra-AI
+- CodeInsight-AI: https://github.com/sommayadeep/CodeInsight-AI
+- Ember-PLATE: https://github.com/sommayadeep/Ember-PLATE
+- CertiTrust: https://github.com/sommayadeep/CertiTrust
+- SugarShield: https://github.com/sommayadeep/SugarShield
+- Trilingo: https://github.com/sommayadeep/Trilingo
+- AlgoViz-DSA-Simulator: https://github.com/sommayadeep/AlgoViz-DSA-Simulator
