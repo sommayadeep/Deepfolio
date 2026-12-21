@@ -24,57 +24,100 @@
   <meta name="twitter:description" content="B.Tech CSE (AI/ML) student at SRM University AP, building intelligent applications and practical software solutions." />
   <meta name="twitter:image" content="https://sommayadeep.vercel.app/images/sommayadeep-share-card.jpg" />
   <link rel="canonical" href="https://sommayadeep.vercel.app/" />
-  <title>Sommayadeep Saha | AI/ML &amp; Full-Stack Developer</title>
+  <title>Sommayadeep Saha | AI/ML Engineer &amp; Full-Stack Developer</title>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "@id": "https://sommayadeep.vercel.app/#person",
-      "name": "Sommayadeep Saha",
-      "url": "https://sommayadeep.vercel.app/",
-      "description": "Sommayadeep Saha is an AI/ML Engineer and Full-Stack Developer pursuing a B.Tech in Computer Science (AI/ML) at SRM University AP, with experience in Python, TypeScript, JavaScript, React, and Node.js.",
-      "jobTitle": "AI/ML Engineer and Full-Stack Developer",
-      "affiliation": {
-        "@type": "CollegeOrUniversity",
-        "name": "SRM University AP"
-      },
-      "sameAs": [
-        "https://github.com/sommayadeep",
-        "https://www.linkedin.com/in/sommayadeep-saha"
-      ],
-      "knowsAbout": [
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Python",
-        "TypeScript",
-        "JavaScript",
-        "React",
-        "Node.js",
-        "Software Engineering",
-        "Web3",
-        "Blockchain",
-        "Full-stack Development",
-        "Computer Science"
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://sommayadeep.vercel.app/#person",
+          "name": "Sommayadeep Saha",
+          "alternateName": "sommayadeep",
+          "url": "https://sommayadeep.vercel.app/",
+          "image": "https://sommayadeep.vercel.app/images/sommayadeep-share-card.jpg",
+          "description": "Sommayadeep Saha is an AI/ML Engineer and Full-Stack Developer pursuing a B.Tech in Computer Science (AI/ML) at SRM University AP, with experience in Python, TypeScript, JavaScript, React, and Node.js.",
+          "jobTitle": "AI/ML Engineer and Full-Stack Developer",
+          "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "SRM University AP"
+          },
+          "sameAs": [
+            "https://github.com/sommayadeep",
+            "https://www.linkedin.com/in/sommayadeep-saha/"
+          ],
+          "knowsAbout": [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Python",
+            "TypeScript",
+            "JavaScript",
+            "React",
+            "Node.js",
+            "Software Engineering",
+            "Web3",
+            "Blockchain",
+            "Full-stack Development",
+            "Computer Science"
+          ],
+          "mainEntityOfPage": {
+            "@id": "https://sommayadeep.vercel.app/#profilepage"
+          }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://sommayadeep.vercel.app/#profilepage",
+          "url": "https://sommayadeep.vercel.app/",
+          "name": "Sommayadeep Saha | AI/ML Engineer & Full-Stack Developer",
+          "description": "Official portfolio and profile of Sommayadeep Saha (sommayadeep), B.Tech Computer Science (AI & ML) student at SRM University AP.",
+          "mainEntity": {
+            "@id": "https://sommayadeep.vercel.app/#person"
+          },
+          "isPartOf": {
+            "@id": "https://sommayadeep.vercel.app/#website"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://sommayadeep.vercel.app/#website",
+          "name": "Sommayadeep Saha",
+          "url": "https://sommayadeep.vercel.app/",
+          "description": "Portfolio of Sommayadeep Saha, an AI/ML Engineer and Full-Stack Developer pursuing a B.Tech in Computer Science (AI/ML) at SRM University AP.",
+          "publisher": {
+            "@id": "https://sommayadeep.vercel.app/#person"
+          }
+        }
       ]
-    }
-  </script>
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "@id": "https://sommayadeep.vercel.app/#website",
-      "name": "Sommayadeep Saha",
-      "url": "https://sommayadeep.vercel.app/",
-      "description": "Portfolio of Sommayadeep Saha, an AI/ML Engineer and Full-Stack Developer pursuing a B.Tech in Computer Science (AI/ML) at SRM University AP.",
-      "publisher": {
-        "@id": "https://sommayadeep.vercel.app/#person"
-      }
     }
   </script>
 </head>
 
 <body>
-  <div id="root"></div>
+  <div id="root">
+    <main>
+      <header>
+        <h1>Sommayadeep Saha</h1>
+        <p>AI/ML Engineer &amp; Full-Stack Developer</p>
+        <p>B.Tech Computer Science (AI &amp; ML), SRM University AP</p>
+      </header>
+      <section aria-labelledby="about-heading">
+        <h2 id="about-heading">About Sommayadeep Saha</h2>
+        <p>
+          Sommayadeep Saha (username: sommayadeep) is an AI/ML Engineer and Full-Stack Developer pursuing a B.Tech in Computer Science (AI &amp; ML) at SRM University AP.
+        </p>
+        <p>
+          He builds intelligent applications and practical software solutions using Python, TypeScript, JavaScript, React, and Node.js.
+        </p>
+      </section>
+      <nav aria-label="Official profiles">
+        <ul>
+          <li><a href="https://github.com/sommayadeep">Sommayadeep Saha on GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/sommayadeep-saha/">Sommayadeep Saha on LinkedIn</a></li>
+          <li><a href="/models/sommayadeep-CV.pdf">Resume (PDF)</a></li>
+        </ul>
+      </nav>
+    </main>
+  </div>
   <script type="module" src="/src/main.tsx"></script>
 </body>
 

@@ -45,7 +45,7 @@ const SocialIcons = () => {
         </span>
         <span onMouseMove={handlePointerMove} onMouseLeave={handlePointerLeave}>
           <a
-            href="https://www.linkedin.com/in/sommayadeep-saha"
+            href="https://www.linkedin.com/in/sommayadeep-saha/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Sommayadeep Saha on LinkedIn"
@@ -54,7 +54,7 @@ const SocialIcons = () => {
           </a>
         </span>
         <span onMouseMove={handlePointerMove} onMouseLeave={handlePointerLeave}>
-          <a href="https://x.com/Sommayadee65755" target="_blank">
+          <a href="https://x.com/Sommayadee65755" target="_blank" rel="noopener noreferrer" aria-label="Sommayadeep Saha on X">
             <FaXTwitter />
           </a>
         </span>
