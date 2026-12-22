@@ -70,7 +70,7 @@ const Navbar = () => {
         >
           {EMAIL}
         </a>
-        <ul>
+        <ul aria-label="Primary navigation">
           <li>
             <a data-href="#about" href="#about">
               <HoverLinks text="ABOUT" />
