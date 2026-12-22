@@ -47,7 +47,9 @@ const WorkImage = (props: Props) => {
         )}
         <img
           src={imageSrc}
-          alt={props.alt}
+          alt={props.alt || "Project preview"}
+          loading="lazy"
+          decoding="async"
           draggable={false}
           onError={() => {
             if (imageSrc !== FALLBACK_IMAGE) {
