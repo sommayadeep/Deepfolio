@@ -1,6 +1,8 @@
 # Deepfolio — Personal Portfolio
 
-Professional portfolio site built with React, TypeScript, GSAP and Three.js.
+Official portfolio of **Sommayadeep Saha** (`sommayadeep`), built with React, TypeScript, GSAP, and Three.js.
+
+Live site: https://sommayadeep.vercel.app/
 
 ![Hero Screenshot](public/images/hero-screenshot.png)
 
