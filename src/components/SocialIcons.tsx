@@ -63,7 +63,8 @@ const SocialIcons = () => {
           className="resume-button"
           href="/models/sommayadeep-CV.pdf"
           target="_blank"
-          rel="noreferrer"
+          rel="noopener noreferrer"
+          aria-label="Download Sommayadeep Saha Resume (PDF)"
           data-cursor="disable"
         >
         <HoverLinks text="RESUME" />
