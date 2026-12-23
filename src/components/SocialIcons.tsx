@@ -36,7 +36,7 @@ const SocialIcons = () => {
   };
 
   return (
-    <div className="icons-section">
+    <div className="icons-section" role="complementary" aria-label="Social profiles and resume">
       <div className="social-icons" data-cursor="icons" id="social">
         <span onMouseMove={handlePointerMove} onMouseLeave={handlePointerLeave}>
           <a href="https://github.com/sommayadeep" target="_blank" rel="noopener noreferrer" aria-label="Sommayadeep Saha on GitHub">
