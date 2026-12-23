@@ -45,6 +45,7 @@ const Contact = () => {
               rel="noopener noreferrer"
               data-cursor="disable"
               className="contact-social"
+              aria-label="Sommayadeep Saha on GitHub"
             >
               Github <MdArrowOutward />
             </a>
@@ -54,6 +55,7 @@ const Contact = () => {
               rel="noopener noreferrer"
               data-cursor="disable"
               className="contact-social"
+              aria-label="Sommayadeep Saha on LinkedIn"
             >
               Linkedin <MdArrowOutward />
             </a>
