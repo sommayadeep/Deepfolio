@@ -70,7 +70,6 @@ const Contact = () => {
             </a>
             <a
               href={PHONE_LINK}
-              target="_blank"
               data-cursor="disable"
               className="contact-social"
             >
