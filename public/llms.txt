@@ -10,6 +10,7 @@
 - LinkedIn: https://www.linkedin.com/in/sommayadeep-saha/
 - Education: B.Tech Computer Science and Engineering (AI & ML), SRM University AP
 - Contact: sommayadeepsaha@gmail.com
+- Tech Stack: React, TypeScript, Vite, GSAP, Three.js
 
 ## Overview
 Sommayadeep Saha builds intelligent applications and full-stack software solutions using Python, TypeScript, JavaScript, React, and Node.js.
