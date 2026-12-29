@@ -35,6 +35,7 @@ Deepfolio is a modern, animated personal portfolio showcasing projects, an inter
 - **Animation / 3D:** GSAP, Three.js
 - **Build:** Vite
 - **Styling:** CSS modules / plain CSS
+- **SEO & AEO:** `sitemap.xml`, `robots.txt`, `llms.txt`, and JSON-LD (`Person`, `ProfilePage`, `WebSite`)
 
 ## Local development
 
