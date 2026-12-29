@@ -66,6 +66,7 @@ const Navbar = () => {
           target="_blank"
           rel="noopener noreferrer"
           className="navbar-connect"
+          aria-label="Email Sommayadeep Saha"
           data-cursor="disable"
         >
           {EMAIL}
