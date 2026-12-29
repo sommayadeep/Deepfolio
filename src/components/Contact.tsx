@@ -31,7 +31,7 @@ const Contact = () => {
             </p>
             <h3>Phone</h3>
             <p>
-              <a href={PHONE_LINK} data-cursor="disable">
+              <a href={PHONE_LINK} data-cursor="disable" aria-label="Call Sommayadeep Saha">
                 {PHONE_DISPLAY}
               </a>
             </p>
