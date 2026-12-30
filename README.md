@@ -60,6 +60,7 @@ Build for production:
 ```bash
 npm run build
 npm run preview
+npm run verify
 ```
 
 Deploy the generated `dist/` folder to Netlify, Vercel, GitHub Pages, or any static hosting provider.
