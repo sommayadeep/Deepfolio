@@ -42,6 +42,28 @@ body {
   outline-offset: 3px;
 }
 
+::selection {
+  background-color: var(--accentColor);
+  color: var(--backgroundColor);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--backgroundColor);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(94, 234, 212, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(94, 234, 212, 0.65);
+}
+
 .skip-to-content {
   position: fixed;
   top: -100px;
