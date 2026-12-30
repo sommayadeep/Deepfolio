@@ -43,7 +43,7 @@ const Contact = () => {
             <a
               href="https://github.com/sommayadeep"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               data-cursor="disable"
               className="contact-social"
               aria-label="Sommayadeep Saha on GitHub"
