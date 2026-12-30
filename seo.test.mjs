@@ -24,3 +24,8 @@ test("projectImageMap.ts does not contain outdated deepsfolio URL", () => {
   const content = fs.readFileSync("src/data/projectImageMap.ts", "utf8");
   assert.equal(content.includes("deepsfolio.vercel.app"), false);
 });
+
+test("vercel.json is valid JSON with headers", () => {
+  const config = JSON.parse(fs.readFileSync("vercel.json", "utf8"));
+  assert.ok(Array.isArray(config.headers), "Expected headers array in vercel.json");
+});
