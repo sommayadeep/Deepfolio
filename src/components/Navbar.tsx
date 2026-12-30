@@ -58,6 +58,9 @@ const Navbar = () => {
   }, []);
   return (
     <>
+      <a href="#about" className="skip-to-content">
+        Skip to content
+      </a>
       <nav className="header" aria-label="Primary navigation">
         <a href="/#" className="navbar-title" data-cursor="disable">          SS
         </a>
