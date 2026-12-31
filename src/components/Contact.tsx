@@ -25,6 +25,7 @@ const Contact = () => {
                 rel="noopener noreferrer"
                 data-cursor="disable"
                 aria-label="Email Sommayadeep Saha"
+                title="Email Sommayadeep Saha"
               >
                 {EMAIL}
               </a>
