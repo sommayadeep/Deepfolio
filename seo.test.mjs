@@ -29,3 +29,9 @@ test("vercel.json is valid JSON with headers", () => {
   const config = JSON.parse(fs.readFileSync("vercel.json", "utf8"));
   assert.ok(Array.isArray(config.headers), "Expected headers array in vercel.json");
 });
+
+test("public/sitemap.xml contains lastmod and canonical loc", () => {
+  const xml = fs.readFileSync("public/sitemap.xml", "utf8");
+  assert.ok(xml.includes("<loc>https://sommayadeep.vercel.app/</loc>"));
+  assert.ok(xml.includes("<lastmod>"));
+});
