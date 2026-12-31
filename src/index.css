@@ -22,6 +22,8 @@
   --backgroundColor: #0a0e17;
   --vh: 100vh;
   --vh: 100svh;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(94, 234, 212, 0.35) var(--backgroundColor);
 }
 
 h1,
