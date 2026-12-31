@@ -49,6 +49,7 @@ const SocialIcons = () => {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Sommayadeep Saha on LinkedIn"
+            title="Sommayadeep Saha on LinkedIn"
           >
             <FaLinkedinIn />
           </a>
