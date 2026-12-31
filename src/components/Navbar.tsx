@@ -62,7 +62,7 @@ const Navbar = () => {
         Skip to content
       </a>
       <nav className="header" aria-label="Primary navigation">
-        <a href="/#" className="navbar-title" data-cursor="disable">          SS
+        <a href="/#" className="navbar-title" aria-label="Sommayadeep Saha Home" data-cursor="disable">          SS
         </a>
         <a
           href={GMAIL_COMPOSE}
