@@ -35,3 +35,9 @@ test("public/sitemap.xml contains lastmod and canonical loc", () => {
   assert.ok(xml.includes("<loc>https://sommayadeep.vercel.app/</loc>"));
   assert.ok(xml.includes("<lastmod>"));
 });
+
+test("public/llms.txt contains official identity and GitHub URL", () => {
+  const llms = fs.readFileSync("public/llms.txt", "utf8");
+  assert.ok(llms.includes("Sommayadeep Saha"));
+  assert.ok(llms.includes("https://github.com/sommayadeep"));
+});
