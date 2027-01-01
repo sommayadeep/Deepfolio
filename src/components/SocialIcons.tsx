@@ -66,6 +66,7 @@ const SocialIcons = () => {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Download Sommayadeep Saha Resume (PDF)"
+          title="Download Sommayadeep Saha Resume (PDF)"
           data-cursor="disable"
         >
         <HoverLinks text="RESUME" />
