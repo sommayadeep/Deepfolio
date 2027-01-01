@@ -83,7 +83,7 @@ const Contact = () => {
               Designed and Developed <br /> by <span>Sommayadeep Saha</span>
             </p>
             <p className="contact-copyright">
-              <MdCopyright /> 2026
+              <MdCopyright /> 2027
             </p>
           </div>
         </div>
